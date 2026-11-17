@@ -682,3 +682,8 @@ https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/tuazar_e
 https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/tuazar_viernesrecargo_CRM.png
 
 <img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/tuazar_viernesrecargo_CRM.png" alt="tuazar_viernesrecargo_CRM.png">
+
+<!-- YoJuego_logo_tiktok.png -->
+https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/YoJuego_logo_tiktok.png
+
+<img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/YoJuego_logo_tiktok.png" alt="YoJuego_logo_tiktok.png">
