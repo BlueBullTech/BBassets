@@ -687,3 +687,13 @@ https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/tuazar_v
 https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/YoJuego_logo_tiktok.png
 
 <img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/YoJuego_logo_tiktok.png" alt="YoJuego_logo_tiktok.png">
+
+<!-- PromoTile550x366_Discount_Offer_PTBR.webp -->
+https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/PromoTile550x366_Discount_Offer_PTBR.webp
+
+<img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/PromoTile550x366_Discount_Offer_PTBR.webp" alt="PromoTile550x366_Discount_Offer_PTBR.webp">
+
+<!-- PromoTile550x366_Discount_Offer_EN.webp -->
+https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/PromoTile550x366_Discount_Offer_EN.webp
+
+<img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/PromoTile550x366_Discount_Offer_EN.webp" alt="PromoTile550x366_Discount_Offer_EN.webp">
