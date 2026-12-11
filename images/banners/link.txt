@@ -707,3 +707,8 @@ https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/Newwelco
 https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/Newwelcom_playx2.png
 
 <img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/Newwelcom_playx2.png" alt="Newwelcom_playx2.png">
+
+<!-- lastchancemailernew.png -->
+https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/lastchancemailernew.png
+
+<img src="https://cdn.jsdelivr.net/gh/BlueBullTech/BBassets@master/images/banners/lastchancemailernew.png" alt="lastchancemailernew.png">
